@@ -15,6 +15,9 @@
 In-depth details regarding the SPARClink program, workflow, and how to fork and contribute your own features are provided here. Please feel free to submit a pull request or an issue ticket if you notice something that can be improved or want to suggest a feature.
 
 ## Contents
+### Data flow
+* [Where does the data come from?](https://github.com/SPARC-FAIR-Codeathon/SPARClink/wiki/Data-Sources)
+
 ### Workflow
 * [Metadata extraction](https://github.com/SPARC-FAIR-Codeathon/SPARClink/wiki/Extracting-Metadata)
 * [Querying for Citations](https://github.com/SPARC-FAIR-Codeathon/SPARClink/wiki/Querying-for-Citations)
