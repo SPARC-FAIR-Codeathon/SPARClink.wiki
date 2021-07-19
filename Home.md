@@ -20,4 +20,4 @@ In-depth details regarding the SPARClink program, workflow, and how to fork and 
 
 ### Workflow
 * [Metadata extraction](https://github.com/SPARC-FAIR-Codeathon/SPARClink/wiki/Extracting-Metadata)
-* [Querying for Citations](https://github.com/SPARC-FAIR-Codeathon/SPARClink/wiki/Querying-for-Citations)
+* [Querying for citations](https://github.com/SPARC-FAIR-Codeathon/SPARClink/wiki/Querying-for-Citations)
